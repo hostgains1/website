@@ -3,6 +3,95 @@ import { BlogPost } from '../types/blog';
 // Blog posts data - Add new articles here
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'jahreswechsel-vermieter-woerthersee-dezember-2026',
+    title: 'Jahreswechsel 2026 am Wörthersee: Was Vermieter vor dem 31. Dezember entscheiden',
+    description: 'Kleinunternehmergrenze, Ortstaxe-Jahresmeldung, Dienstleisterverträge: Welche Entscheidungen für Vermieter am Wörthersee in den letzten Dezemberwochen 2026 tatsächlich relevant sind.',
+    excerpt: 'Die letzten fünf Wochen des Kalenderjahres wirken operativ ruhig und sind es steuerlich nicht. Eine strukturierte Betrachtung der Entscheidungen, die vor dem 31. Dezember 2026 fallen – und nach dem Jahreswechsel nicht mehr korrigierbar sind.',
+    content: `
+<p class="text-lg text-gray-600 mb-8 leading-relaxed">Die letzten fünf Wochen des Jahres sind für Vermieter in Kärnten keine ruhige Zeit – auch wenn die Buchungslast es manchmal vermuten lässt. Zwischen 25. November und 31. Dezember entscheiden sich drei Dinge, die das gesamte Vermietungsjahr 2027 vorprägen: der steuerliche Status, die vertragliche Ausgangslage und die operative Dokumentation. Wer in dieser Phase nichts tut, trifft trotzdem eine Entscheidung – nur eine, die später nicht mehr korrigierbar ist.</p>
+
+<p>Besonders unterschätzt wird dabei die <strong>Kleinunternehmergrenze</strong>. Sie ist seit 2025 auf 55.000 Euro Jahresumsatz angehoben, ergänzt um eine Toleranzgrenze von 60.500 Euro. Für viele Vermieter am Wörthersee – gerade für die mit zwei oder drei Objekten – rückt diese Schwelle in genau diesen Wochen in den rechenbaren Bereich.</p>
+
+<h2 id="umsatzgrenze">Wo die 55.000-Euro-Schwelle wirklich steht</h2>
+
+<p>Die Regelung ist unter vielen Vermietern noch nicht in der neuen Form angekommen. Die alte Grenze von 35.000 Euro, die bis Ende 2024 galt, ist Vergangenheit. Seit 1. Jänner 2025 liegt sie bei <strong>55.000 Euro Jahresumsatz</strong> aus allen unternehmerischen Tätigkeiten des Vermieters zusammen.</p>
+
+<p>Zusätzlich greift eine Toleranzzone: Bis 60.500 Euro – also 10 Prozent über 55.000 Euro – bleibt die Befreiung im laufenden Jahr erhalten. Wer in dieser Zone landet, kann das Jahr zu Ende bringen, verliert die Kleinunternehmerregelung aber ab dem 1. Jänner des Folgejahres.</p>
+
+<p>Entscheidend ist, was in die Berechnung einfließt. Nicht nur die Vermietungseinnahmen zählen, sondern auch andere unternehmerische Tätigkeiten – freiberufliche Nebeneinnahmen, Beratungshonorare, gewerbliche Einkünfte aus anderen Quellen. Diese Umsätze werden für die Grenze zusammengerechnet, nicht getrennt geführt.</p>
+
+<h2 id="zahlungseingang">Was im Dezember noch beeinflussbar ist</h2>
+
+<p>Der österreichische Umsatzbegriff folgt bei kleinen Vermietern dem Zuflussprinzip: Was auf dem Konto landet, zählt in dem Kalenderjahr, in dem es dort landet.</p>
+
+<p>Für die Kurzzeitvermietung läuft das meist über Airbnb und Booking.com. Airbnb wickelt die Auszahlung in der Regel 24 Stunden nach Anreise des Gastes ab. Booking.com arbeitet je nach Konfiguration mit Gästezahlung beim Vermieter oder mit dem Virtual-Credit-Card-Modell, das an den Buchungszeitpunkt gekoppelt ist.</p>
+
+<p>In der Praxis bedeutet das: Eine Buchung mit Anreise am 29. Dezember 2026 fällt umsatzsteuerlich noch ins Jahr 2026. Eine Buchung mit Anreise am 1. Jänner 2027 zählt bereits ins neue Jahr – auch wenn der Gast bereits im Dezember angezahlt hat. Für Vermieter, die nahe an der Umsatzgrenze liegen, ist das ein stiller, aber nicht unerheblicher Hebel.</p>
+
+<h2 id="option">Die Option auf Regelbesteuerung</h2>
+
+<p>Nicht jeder Vermieter profitiert von der Kleinunternehmerregelung. Wer im kommenden Jahr größere Investitionen plant – neue Küche, Terrassen-Sanierung, Smart-Home-Nachrüstung –, verliert ohne Regelbesteuerung den <strong>Vorsteuerabzug</strong>.</p>
+
+<p>Die 20 Prozent Umsatzsteuer auf eine 15.000-Euro-Investition sind 3.000 Euro, die nur über die Regelbesteuerung zurückholbar sind. Auf Beherbergungsleistungen selbst fallen in Österreich 10 Prozent Umsatzsteuer an – die Rechnung kippt also in beide Richtungen, abhängig vom Investitionsvolumen und vom Durchschnittsumsatz.</p>
+
+<p>Der Weg dorthin: Innerhalb der ersten Jahre kann freiwillig zur Regelbesteuerung optiert werden. Die Option bindet aber für mindestens fünf Jahre. Ein kurzfristiger Wechsel, um eine einzelne Investition "mitzunehmen", ist nicht möglich.</p>
+
+<p><em>Wer darüber nachdenkt, sollte den Dezember nicht verstreichen lassen, ohne mit dem Steuerberater durchzurechnen, wie sich die 10 Prozent auf Beherbergungsleistungen gegen den Vorsteuerabzug auf Investitionen und laufende Betriebskosten verhalten.</em></p>
+
+<h2 id="ortstaxe">Ortstaxe und Jahresmeldung in Kärnten</h2>
+
+<p>Die Kärntner Nächtigungsabgabe ist zum 1. November 2026 auf einen landesweiten Satz von 4,50 Euro pro Erwachsenem und Nacht umgestellt worden. Die Abrechnung erfolgt aber nicht erst im neuen Jahr – die meisten Kärntner Gemeinden verlangen die <strong>Jahresmeldung bis Ende Jänner 2027</strong>, teilweise mit Fristen Mitte oder Ende Februar, je nach Gemeindeverordnung.</p>
+
+<p>Für Vermieter am Wörthersee ist die konsolidierte Erfassung der Nächtigungen – getrennt nach Ortstaxe-Pflicht und Befreiung – im Dezember noch beeinflussbar: Wer jetzt die Jahresliste aus den Kanälen und aus der eigenen Gästeverwaltung konsolidiert, startet nicht in eine Last-Minute-Recherche kurz vor der Jänner-Frist.</p>
+
+<p>Airbnb hebt die Ortstaxe in bestimmten Kärntner Gemeinden automatisch ein und leitet sie direkt weiter. In anderen Gemeinden – und bei Booking.com weitgehend durchgängig – erfolgt die Abrechnung durch den Vermieter selbst. Die saubere Trennung dieser beiden Blöcke ist keine Buchhaltungsübung, sondern die Voraussetzung dafür, dass eine Gemeindeprüfung im Februar nichts findet.</p>
+
+<h2 id="vertraege">Reinigungs- und Dienstleisterverträge für 2027</h2>
+
+<p>Dezember ist der klassische Monat für Vertragsverlängerungen im Dienstleistungsumfeld – Reinigung, Wäscheservice, Außenbetreuung, Winterdienst. Viele dieser Verträge sind mit Preisanpassungsklauseln ausgestattet, die an den Verbraucherpreisindex oder an spezifische Lohnindizes gekoppelt sind.</p>
+
+<p>Für die Hauptsaison 2027 sind zwei Entwicklungen in Kärnten absehbar: die anhaltende Lohnkostensteigerung im Dienstleistungssektor und die steigende Reinigungsintensität durch kürzere Aufenthalte in der Nebensaison. Wer die Reinigungspauschale erst im März neu verhandelt, sitzt bereits mitten in der Vorsaison und hat keinen Spielraum mehr – weder zeitlich noch preislich.</p>
+
+<p>Wer das operative Management auslagert, lässt diese Vertragsarbeit laufen. Strukturiertes <a href="/airbnb-management">Airbnb Management in Kärnten</a> bedeutet in der Praxis, dass Reinigungsverträge, Dienstleister-Service-Levels und Qualitätskontrolle als ein zusammenhängender Block verhandelt werden – nicht als drei einzelne Positionen zu drei verschiedenen Zeitpunkten im Jahr.</p>
+
+<h2 id="belege">Belege und Dokumentation vor dem Jahresabschluss</h2>
+
+<p>Was im Dezember an Belegen nicht sortiert ist, wird im Jänner nicht besser. Die Einnahmen-Ausgaben-Rechnung für 2026 verlangt eine lückenlose Zuordnung aller vermietungsrelevanten Positionen – Plattformgebühren, Reinigung, Instandhaltung, Betriebskosten, Abschreibungen.</p>
+
+<p>Besonders bei gemischt genutzten Immobilien – teils privat bewohnt, teils vermietet – ist die <strong>Aufteilung der Jahreskosten nach Vermietungstagen</strong> die eigentliche Pflichtaufgabe vor dem Jahreswechsel. Wer jetzt die Belegungstage aus allen Kanälen konsolidiert, hat im Jänner eine Zahl, mit der die Steuererklärung in wenigen Stunden fertig wird. Wer es nicht tut, verschiebt den Aufwand auf März oder April – und schiebt damit auch die Entscheidung über 2027 nach hinten.</p>
+
+<p><em>Die Belegarbeit ist nicht steuerlich erforderlich, weil das Finanzamt sie verlangt. Sie ist operativ erforderlich, weil ohne saubere Zahlen keine strategische Entscheidung für das Folgejahr belastbar ist.</em></p>
+
+<h2 id="was-bleibt">Was in diesen Wochen tatsächlich zählt</h2>
+
+<p>Nicht jede dieser Entscheidungen ist für jeden Vermieter relevant. Wer deutlich unter der 55.000-Euro-Schwelle liegt und keine größere Investition plant, kann die meisten Punkte zurückstellen – mit der Einschränkung, dass die Ortstaxe-Meldung dennoch zu erledigen ist.</p>
+
+<p>Wer dagegen mit zwei oder drei Objekten am Wörthersee nahe an der Umsatzgrenze operiert, oder wer 2027 strukturell investieren will, sollte die restlichen Dezembertage als Entscheidungsfenster behandeln. Die Themen lassen sich nicht ins neue Jahr verschieben: Das Steuerjahr endet mit dem Kalenderjahr, und die Grenzwerte werden am 31. Dezember um Mitternacht festgeschrieben.</p>
+
+<p>Für eine strukturierte Einschätzung der eigenen Ausgangslage lohnt sich eine <a href="/analyse">Potenzialanalyse</a> – nicht als Steuerberatung, sondern als Grundlage für die Gespräche, die im Dezember ohnehin stattfinden müssen.</p>
+    `,
+    tableOfContents: [
+      { id: 'umsatzgrenze', text: 'Wo die 55.000-Euro-Schwelle wirklich steht', level: 2 },
+      { id: 'zahlungseingang', text: 'Was im Dezember noch beeinflussbar ist', level: 2 },
+      { id: 'option', text: 'Die Option auf Regelbesteuerung', level: 2 },
+      { id: 'ortstaxe', text: 'Ortstaxe und Jahresmeldung in Kärnten', level: 2 },
+      { id: 'vertraege', text: 'Reinigungs- und Dienstleisterverträge für 2027', level: 2 },
+      { id: 'belege', text: 'Belege und Dokumentation vor dem Jahresabschluss', level: 2 },
+      { id: 'was-bleibt', text: 'Was in diesen Wochen tatsächlich zählt', level: 2 },
+    ],
+    author: {
+      name: 'Julian Ograjensek',
+      role: 'Mitgründer & Geschäftsführer',
+      avatar: '/Julian.webp',
+    },
+    publishedAt: '2026-11-25',
+    category: 'Recht & Steuern',
+    tags: ['Jahreswechsel', 'Steuern', 'Kleinunternehmergrenze', 'Umsatzsteuer', 'Ortstaxe', 'Dezember 2026', 'Wörthersee', 'Jahresabschluss'],
+    featuredImage: 'https://images.unsplash.com/photo-1486308510493-aa64833637bc?auto=format&fit=crop&w=1200&q=80',
+    featuredImageAlt: 'Verschneite Winterszene in Kärnten – Symbolbild für den Jahreswechsel und die steuerlichen Entscheidungen, die Vermieter am Wörthersee bis zum 31. Dezember 2026 treffen müssen',
+    readingTime: 6,
+  },
+  {
     slug: 'airbnb-jetzt-buchen-spaeter-bezahlen-woerthersee-2026',
     title: 'Airbnb: Jetzt buchen, später bezahlen – was das am Wörthersee ändert',
     description: 'Airbnb hat „Reserve Now, Pay Later" weltweit ausgerollt. Für Vermieter am Wörthersee verschiebt das nicht den Umsatz, sondern die Belastbarkeit des Kalenders.',
