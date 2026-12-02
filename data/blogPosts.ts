@@ -3,6 +3,95 @@ import { BlogPost } from '../types/blog';
 // Blog posts data - Add new articles here
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'airbnb-top-gaeste-rabatt-15-prozent-woerthersee-dezember-2026',
+    title: 'Airbnbs 15-Prozent-Rabatt für Top-Gäste am Wörthersee',
+    description: 'Airbnb bietet seit Herbst 2026 einen 15-Prozent-Rabatt für Top-bewertete Gäste. Für Vermieter am Wörthersee ist das keine Rabattfrage, sondern eine Reichweitenfrage.',
+    excerpt: 'Seit dem Airbnb Fall Update 2026 können Vermieter einen Rabatt von 15 Prozent für Gäste ab 4,8 Sternen aktivieren. Was wie eine Rabattmechanik wirkt, ist in Wirklichkeit ein Reichweiten-Hebel – mit klaren Gewinnern und einer stillen Verlierergruppe.',
+    content: `
+<p class="text-lg text-gray-600 mb-8 leading-relaxed">Airbnb hat im Herbst 2026 eine neue Rabattmechanik ausgerollt: Vermieter können einen Preisnachlass von 15 Prozent für Gäste gewähren, die in der Airbnb-internen Bewertungsskala bei <strong>4,8 Sternen oder höher</strong> und mit mindestens drei Bewertungen stehen. Für den europäischen Markt lief zwischen 22. September und 17. November 2026 ein Opt-in-Pilot, in dem Airbnb teilnehmenden Vermietern einen 175-Euro-Bonus auszahlte, sofern der Rabatt im Fenster aktiv blieb. Am Wörthersee stellt sich für Vermieter nach Pilotende die Frage, wie dauerhaft dieser Hebel zu bewerten ist – und wann er sich rechnet.</p>
+
+<p>Oberflächlich klingt die Mechanik nach einer Rabattaktion. In der Praxis ist sie keine. Die 15 Prozent sind nicht verhandelbar, sie werden <em>ausschließlich in der Airbnb-App</em> sichtbar und zielen auf ein sehr spezifisches Gast-Segment. Wer die Logik dahinter versteht, erkennt, dass die Funktion weniger ein Preis- als ein Verteilungswerkzeug ist.</p>
+
+<h2 id="definition">Wer nach Airbnb als Top-Gast gilt</h2>
+
+<p>Die Schwelle liegt bei <strong>4,8 Sternen Durchschnittsbewertung</strong>, die ein Gast von bisherigen Gastgebern erhalten hat. Zusätzlich braucht der Gast mindestens drei Bewertungen in seinem Profil. Beide Kriterien müssen erfüllt sein – ein Gast mit zwei 5-Sterne-Bewertungen fällt aus dem Zielsegment, ein Gast mit sechs Bewertungen bei einem Schnitt von 4,7 ebenfalls.</p>
+
+<p>Die Kennzahl ist für Vermieter relevant, weil sie etwas über Buchungsverhalten aussagt. Gäste mit 4,8+ und mehreren Bewertungen reisen regelmäßig, sind erfahren im Umgang mit Kurzzeitvermietung und produzieren statistisch weniger Supportfälle. Für ein Objekt am Wörthersee bedeutet das: Die Zielgruppe des Rabatts ist weitgehend deckungsgleich mit der Gästestruktur, die Vermieter ohnehin bevorzugen.</p>
+
+<h2 id="sichtbarkeit">Wo der Rabatt tatsächlich erscheint</h2>
+
+<p>Airbnb zeigt den reduzierten Preis nicht pauschal. Der Rabatt ist an die <strong>mobile App</strong> gebunden – im Browser und auf Mobile-Web bleibt der Standardpreis sichtbar. Für ein Inserat im Pilotbetrieb hieß das in der Praxis: Ein Großteil der jüngeren Direktbucher sieht den rabattierten Preis; Nutzer, die Angebote am Laptop vergleichen, sehen ihn nicht.</p>
+
+<p>Die Verteilung ist kein Nebeneffekt, sondern Teil der Logik. Airbnb nutzt die App-Exklusivität als Hebel, um das Buchungsverhalten weiter in die eigene App zu verlagern. Vermieter zahlen den Rabatt, Airbnb bekommt stärkere App-Metriken – ein klassischer Plattform-Trade.</p>
+
+<p>Wichtig für die Kalkulation: Der <em>angezeigte</em> Preis ist nicht der <em>durchschnittliche</em> Preis. Ein Rabatt von 15 Prozent gilt nur für die Buchungen, die tatsächlich von qualifizierten Top-Gästen über die App kommen. Der Großteil der Buchungen am Wörthersee – Pauschalen, Direktbucher, Booking.com-Volumen – wird davon nicht berührt.</p>
+
+<h2 id="finanzen">Wer die 15 Prozent trägt</h2>
+
+<p>Der Rabatt wird vollständig vom Vermieter getragen. Airbnb hält die Provisionsstruktur unverändert und berechnet seine Service-Gebühr auf den rabattierten Preis. Das bedeutet in Zahlen:</p>
+
+<p>Eine Winternacht am Wörthersee mit einem Standardpreis von 180 Euro reduziert sich für den qualifizierten Gast auf 153 Euro. Die 27 Euro Differenz gehen zu Lasten des Vermieters. Bei einem Vier-Nächte-Aufenthalt summiert sich das auf 108 Euro – das entspricht ungefähr einer Reinigungspauschale für ein mittleres Objekt am See.</p>
+
+<p>Der Pilotbetrieb zeigte nach Airbnb-eigenen Angaben, dass Inserate mit aktiviertem Rabatt rund 6 Prozent mehr gebuchte Nächte verzeichneten und eine um rund 15 Prozent höhere Buchungswahrscheinlichkeit durch Top-Gäste aufwiesen. Diese Zahlen sind von Airbnb, nicht von unabhängiger Seite verifiziert – sie geben eine Richtung, keine Garantie.</p>
+
+<h2 id="rechnung">Die Rechnung, die wirklich zählt</h2>
+
+<p>Für Vermieter am Wörthersee ist die interessante Frage nicht, ob der Rabatt in der App sichtbar ist. Sie lautet: <em>Hätte der gleiche Gast auch ohne Rabatt gebucht?</em></p>
+
+<p>Bei einem Inserat, das in den Wintermonaten ohnehin zu 90 Prozent ausgelastet ist, ist die Antwort fast immer ja. Der Rabatt verteilt dann lediglich Umsatz um – vom Vermieter zum Gast – ohne zusätzliche Nächte zu generieren. In diesem Fall sind die 6 Prozent mehr gebuchte Nächte keine Netto-Rendite, sondern eine Cannibalisierung des eigenen Umsatzes.</p>
+
+<p>Anders bei Inseraten mit schwächerer Auslastung in der Nebensaison. Objekte mit Belegungsraten unter 50 Prozent im Winter profitieren strukturell stärker, weil der Rabatt dort echte Zusatzbuchungen aktiviert. In Kombination mit Mindestaufenthaltsregeln lässt sich die Wirkung weiter steuern: Ein Rabatt wirkt bei einer Drei-Nächte-Minimumregel anders als bei einem Sieben-Nächte-Block.</p>
+
+<p><strong>Faustregel aus der Pilotbeobachtung:</strong> Je höher die Grundauslastung, desto geringer der Netto-Nutzen des Rabatts. Je niedriger die Auslastung und je länger die durchschnittliche Aufenthaltsdauer, desto klarer rechnet er sich.</p>
+
+<h2 id="winter">Warum die Mechanik im Wörthersee-Winter besonders beobachtet werden sollte</h2>
+
+<p>Der Winter am Wörthersee ist kein Skigebiet-Winter mit automatischer Nachfrage. Nebensaison-Buchungen hängen stärker von Preissichtbarkeit und Reichweite ab als in der Hauptsaison. Hier wirkt der 15-Prozent-Rabatt als Reichweiten-Verstärker – weil Airbnb Inserate mit aktivierter Funktion in der App-Suchlogik <em>bevorzugt ausspielt</em>. Das ist der entscheidende Punkt, der in der Rabattdiskussion oft übersehen wird.</p>
+
+<p>Die Funktion ist nicht nur ein Preisnachlass. Sie ist auch ein Ranking-Signal. Airbnb belohnt Vermieter, die mit der eigenen App-Monetarisierung mitgehen, mit höherer Sichtbarkeit. Für Inserate, die in der Suche ohnehin zwischen Position 15 und 30 schwanken, kann dieser Sichtbarkeitseffekt mehr wert sein als der 15-Prozent-Abschlag.</p>
+
+<p>Gleichzeitig bedeutet das: Wer den Rabatt nicht aktiviert, verliert in der App-Suche gegen vergleichbare Inserate, die ihn aktivieren. Die Entscheidung ist damit nicht mehr "lohnt sich der Rabatt" – sondern "kann ich es mir leisten, nicht teilzunehmen".</p>
+
+<h2 id="umgang">Praktische Entscheidung für Dezember und Jänner</h2>
+
+<p>Drei Szenarien zeichnen sich für Vermieter am Wörthersee ab. Erstens: Inserate mit hoher Winterauslastung – etwa durchgängig gebuchte Ski-Wochenenden und Silvester – haben wenig zu gewinnen und können den Rabatt zurückstellen, bis die Datenlage für das eigene Objekt belastbarer ist.</p>
+
+<p>Zweitens: Inserate mit mittlerer Auslastung, die zwischen 50 und 75 Prozent im Winter liegen, sollten den Rabatt testweise für sechs bis acht Wochen aktivieren und die Auswirkung auf App-Ranking und Buchungsvolumen beobachten. Die Datenlage nach zwei Monaten reicht, um eine belastbare Entscheidung zu treffen.</p>
+
+<p>Drittens: Inserate in der Nebensaison-Vermarktung mit Belegungsraten unter 50 Prozent profitieren strukturell am stärksten. Hier verändert der Rabatt nicht nur den Preis, sondern das Sichtbarkeits-Profil. Wer diese Position hat, sollte den Hebel ernsthaft prüfen.</p>
+
+<p>In allen drei Fällen gilt: Die Entscheidung ist nicht einmalig. Der Rabatt kann monatlich aktiviert und deaktiviert werden, ohne dass Ranking-Nachteile aus der Entfernung entstehen. Wer professionell managt – mit <a href="/leistungen">Full-Service Kurzzeitvermietung</a> oder im Eigenregie – wird diese Funktion wie Mindestaufenthalt und Pricing-Grenzen behandeln: als eine Variable, die saisonal kalibriert wird.</p>
+
+<h2 id="rahmen">Was die Funktion über Airbnb insgesamt sagt</h2>
+
+<p>Der Rabatt für Top-Gäste ist nicht isoliert zu betrachten. Er reiht sich in eine Serie von Updates ein, mit denen Airbnb 2026 das Verhältnis zwischen App, Algorithmus und Vermieter neu sortiert: dynamische Stornierungsbedingungen aus dem Winter-Release 2025, der Multi-Listing-Kalender aus dem Fall Update, die KI-Verdienst-Prognosen für kleinere Gastgeber.</p>
+
+<p>Gemeinsam ist diesen Updates ein Muster: Airbnb verlagert immer mehr strategische Entscheidungen in eine algorithmische Logik und belohnt Vermieter, die mitmachen, mit Sichtbarkeit. Wer nicht mitmacht, wird nicht abgestraft – aber er verliert gegenüber Mitbewerbern, die die Hebel nutzen.</p>
+
+<p>Für die Wintermonate 2026/27 am Wörthersee heißt das: Der 15-Prozent-Rabatt für Top-Gäste ist weder Allheilmittel noch Falle. Er ist ein Instrument, das bei richtiger Auslastungs-Logik Rendite bringt und bei falscher Umgebung Umsatz kostet. Die Differenz zwischen beiden Fällen entscheidet sich nicht an der Rabatthöhe – sondern an der Auslastung und dem App-Anteil des jeweiligen Inserats.</p>
+    `,
+    tableOfContents: [
+      { id: 'definition', text: 'Wer nach Airbnb als Top-Gast gilt', level: 2 },
+      { id: 'sichtbarkeit', text: 'Wo der Rabatt tatsächlich erscheint', level: 2 },
+      { id: 'finanzen', text: 'Wer die 15 Prozent trägt', level: 2 },
+      { id: 'rechnung', text: 'Die Rechnung, die wirklich zählt', level: 2 },
+      { id: 'winter', text: 'Warum die Mechanik im Wörthersee-Winter besonders beobachtet werden sollte', level: 2 },
+      { id: 'umgang', text: 'Praktische Entscheidung für Dezember und Jänner', level: 2 },
+      { id: 'rahmen', text: 'Was die Funktion über Airbnb insgesamt sagt', level: 2 },
+    ],
+    author: {
+      name: 'Mario Brenner',
+      role: 'Mitgründer & Geschäftsführer',
+      avatar: '/Mario.webp',
+    },
+    publishedAt: '2026-12-02',
+    category: 'Pricing & Strategie',
+    tags: ['Airbnb', 'Fall Update 2026', 'Rabatt', 'Top-Gäste', 'Pricing', 'Mobile-App', 'Wörthersee', 'Winter 2026'],
+    featuredImage: 'https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=80',
+    featuredImageAlt: 'Winterlandschaft am Bergsee mit Spiegelung – Symbolbild für die stille, strategische Phase im Wörthersee-Winter 2026, in der Vermieter über Rabatt- und Sichtbarkeits-Hebel auf Airbnb entscheiden',
+    readingTime: 6,
+  },
+  {
     slug: 'jahreswechsel-vermieter-woerthersee-dezember-2026',
     title: 'Jahreswechsel 2026 am Wörthersee: Was Vermieter vor dem 31. Dezember entscheiden',
     description: 'Kleinunternehmergrenze, Ortstaxe-Jahresmeldung, Dienstleisterverträge: Welche Entscheidungen für Vermieter am Wörthersee in den letzten Dezemberwochen 2026 tatsächlich relevant sind.',
