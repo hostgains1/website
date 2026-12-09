@@ -3,6 +3,89 @@ import { BlogPost } from '../types/blog';
 // Blog posts data - Add new articles here
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'semesterferien-2027-woerthersee-drei-nachfragefenster-februar',
+    title: 'Semesterferien 2027 am Wörthersee: Drei Wochen, drei Märkte',
+    description: 'Wien, Kärnten, Oberösterreich: Die gestaffelten Semesterferien 2027 schaffen drei unterschiedliche Nachfragefenster am Wörthersee – mit drei Pricing-Logiken statt einer Februar-Woche.',
+    excerpt: 'Die österreichischen Semesterferien 2027 verteilen sich auf drei aufeinanderfolgende Februar-Wochen – mit drei unterschiedlichen Quellmärkten, Preisfenstern und Buchungsrhythmen. Wer den Februar am Wörthersee als einheitliche Nebensaison kalkuliert, verschenkt strukturell zwei Drittel des Monats.',
+    content: `
+<p class="text-lg text-gray-600 mb-8 leading-relaxed">Die österreichischen Semesterferien 2027 fallen auf drei aufeinanderfolgende Wochen im Februar – ein Rhythmus, der für Vermieter am Wörthersee weit mehr ist als ein Blick in den Schulferienkalender. Jede der drei Wochen bringt eine andere Buchungslogik, ein anderes Preisfenster und eine andere durchschnittliche Aufenthaltsdauer. Wer die Winternebensaison im Februar als eine Phase denkt, verliert strukturell zwei Drittel davon.</p>
+
+<p>Die Dezemberwochen sind der Moment, in dem Vermieter die Februar-Kalibrierung festlegen. Buchungen für die Semesterferien laufen in zwei Hauptfenstern – von Mitte Dezember bis Mitte Jänner und noch einmal Ende Jänner für kurzfristige Bucher. Wer in dieser Phase mit einem Einheitspreis arbeitet, verschenkt in der ersten und dritten Woche Rendite und schreckt in der zweiten Woche Buchungen über Mindestaufenthalt-Regeln ab.</p>
+
+<h2 id="dreiwochen">Die drei Wochen sind nicht gleich</h2>
+
+<p>Die amtliche Ferienverteilung 2027 teilt Österreich in drei Blöcke. In der Woche vom <strong>1. bis 6. Februar 2027</strong> haben Wien und Niederösterreich frei. In der Woche vom <strong>8. bis 13. Februar</strong> folgen Burgenland und Kärnten. In der Woche vom <strong>15. bis 20. Februar</strong> sind die Semesterferien in Oberösterreich, Salzburg, Steiermark, Tirol und Vorarlberg.</p>
+
+<p>Für den Wörthersee bedeutet diese Reihenfolge, dass sich die Gästestruktur über drei Wochen deutlich verschiebt. In der ersten Woche kommen primär Wiener und Niederösterreicher. In der zweiten Woche ist der Markt doppelt beschränkt: Burgenländer reisen in geringer Zahl, und Kärntner sind lokaler Markt – sie buchen am eigenen See keine Ferienwohnungen. In der dritten Woche dominieren Oberösterreicher und Steirer.</p>
+
+<h2 id="woche1">Woche 1: Das stärkste Fenster</h2>
+
+<p>Die Wiener und Niederösterreicher Woche vom 1. bis 6. Februar ist das stärkste Buchungsfenster des Monats. Wien ist der kaufkräftigste Quellmarkt für den Wörthersee, mit kurzer Fahrdistanz, hoher Zweitwohnsitz-Vertrautheit und einer Zielgruppe, die mit ÖV-Anbindung souverän umgeht – seit 1. November 2026 fahren Übernachtungsgäste in Kärnten mit der digitalen Gästekarte kostenlos Bus und Bahn.</p>
+
+<p>Diese Gäste sind überdurchschnittlich oft Familien mit Kindern zwischen sechs und zwölf Jahren – also die Zielgruppe, die eine Semesterferienwoche vollständig bucht. Sie kalkulieren mit fünf bis sieben Nächten und akzeptieren Aufpreise für Objekte mit zwei Schlafzimmern oder guter Verbindung zur Gerlitzen.</p>
+
+<p><strong>Preislogik:</strong> Die erste Woche verträgt die höchsten Februar-Preise – vorausgesetzt, das Objekt bedient Familien. Ein Mindestaufenthalt von sieben Nächten ist in dieser Woche kein Risiko, sondern Standard.</p>
+
+<h2 id="woche2">Woche 2: Das strukturelle Loch</h2>
+
+<p>Die zweite Woche, 8. bis 13. Februar, ist das Zwischenfenster. Burgenländer sind ein zahlenmäßig kleiner Quellmarkt. Kärntner buchen lokal keine Ferienwohnungen. Was bleibt, sind Gäste aus Deutschland – überwiegend Bayern mit wechselnden Ferienzeiten – sowie Nachbuchungen von Wienern, die in Woche 1 verpasst haben.</p>
+
+<p>In dieser Woche sind Mindestaufenthalte ab sechs Nächten oft ein Fehler. Das richtige Signal ist umgekehrt: <em>drei bis vier Nächte Minimum</em>, kombiniert mit einem Wochenend-Preis für die Freitag-bis-Sonntag-Buchungen aus München, Nürnberg oder Regensburg. Wer Woche 2 mit Woche-1-Preisen führt, bleibt leer.</p>
+
+<p>Praktisch ergibt sich damit die Chance auf zwei kleinere Buchungen statt einer großen – wenn die Kalender-Logik flexible Zuschnitte erlaubt. Das verlangt Pricing-Anpassungen, keine Rabatte. Woche 2 ist ein Angebot für ein anderes Segment, nicht derselbe Markt zu niedrigerem Preis.</p>
+
+<h2 id="woche3">Woche 3: Das unterschätzte Fenster</h2>
+
+<p>Die dritte Woche, 15. bis 20. Februar, wird von Vermietern am Wörthersee häufig unterschätzt. Oberösterreicher und Steirer sind die mengenmäßig zweit- und drittgrößten Quellmärkte für die Kärntner Kurzzeitvermietung – mit Fahrdistanzen von zwei bis vier Stunden und hohem Anteil an Familienreisen.</p>
+
+<p>Salzburger und Tiroler buchen am Wörthersee seltener; ihre Nähe zu den eigenen Skigebieten ist höher. Vorarlberger sind marginal. Das Hauptvolumen der Woche kommt aus OÖ und der Steiermark. Diese Gäste buchen tendenziell später als Wiener – die Buchungsspitze liegt in der ersten Jänner-Hälfte, nicht im Dezember.</p>
+
+<p>Wer ein Objekt auf OÖ-Familien zuschneidet – Zwei-Zimmer-Wohnung, konkrete Hinweise auf Skiverleih und Gerlitzen-Anbindung, klare ÖV-Beschreibung – kann in Woche 3 Preise auf Woche-1-Niveau rechtfertigen. Der Markt zahlt sie, sofern das Inserat die Zielgruppe konkret anspricht statt generisch zu bleiben.</p>
+
+<h2 id="kalkulation">Was eine saubere Woche-für-Woche-Kalkulation einbringt</h2>
+
+<p>Eine Beispielrechnung für ein Zwei-Zimmer-Objekt am Wörthersee mit 180 Euro Grundpreis zeigt die Differenz. Bei einem Einheitspreis für die drei Februarwochen liegt die realisierte Belegung erfahrungsgemäß bei <strong>14 bis 17 Nächten</strong> – meist voll in Woche 1, teilweise in Woche 3, dünn in Woche 2.</p>
+
+<p>Mit gestaffelter Logik – rund 220 Euro in Woche 1, 150 Euro in Woche 2 mit kurzen Mindestaufenthalten, 200 Euro in Woche 3 – steigt die Belegung auf 18 bis 20 Nächte. Die höheren Preise in Woche 1 und 3 kompensieren den niedrigeren Woche-2-Preis mehr als doppelt.</p>
+
+<p>Der Netto-Effekt liegt bei 12 bis 18 Prozent mehr Umsatz über denselben Kalender. Das setzt Pricing-Pflege voraus, die über Smart-Pricing-Standard hinausgeht. Wer die Kalibrierung manuell und ohne Marktdaten macht, verfehlt sie häufig in die falsche Richtung: zu hohe Preise in Woche 2, zu niedrige in Woche 3. Ein strukturiertes <a href="/airbnb-management">Airbnb Management in Kärnten</a> arbeitet in dieser Phase nicht mit einem Februar-Preis, sondern mit drei.</p>
+
+<h2 id="buchungsfenster">Wann die Buchungen tatsächlich eintreffen</h2>
+
+<p>Die drei Wochen haben unterschiedliche Buchungsrhythmen. Woche 1 wird früh gebucht: rund 60 Prozent der Buchungen fallen zwischen 15. Dezember und 10. Jänner. Woche 2 lebt von Kurzfristbuchungen – über die Hälfte kommt in den letzten zwei Wochen vor Anreise. Woche 3 liegt dazwischen, mit einer Spitze Mitte Jänner.</p>
+
+<p>Diese Rhythmen bestimmen, wann Preisanpassungen wirken. Eine Preissenkung in Woche 1 nach dem 15. Jänner hat wenig Effekt – der Großteil der Buchungen ist dann getätigt. Umgekehrt ist eine Preissenkung in Woche 2 noch Ende Jänner wirksam. Pricing-Entscheidungen müssen zum Buchungsfenster passen, nicht zum Kalender.</p>
+
+<p>Was dabei oft übersehen wird:<br>Nicht die Februar-Nachfrage ist das Problem – sondern die Annahme, sie wäre homogen.</p>
+
+<h2 id="fazit">Die Februar-Regel</h2>
+
+<p>Der Februar ist am Wörthersee keine Einheitswoche. Er ist ein strukturell differenzierter Monat mit drei Märkten. Vermieter, die ihn als drei Phasen führen, erzielen aus dem gleichen Kalender spürbar mehr Umsatz – nicht durch bessere Fotos oder bessere Texte, sondern durch die saubere Trennung der Nachfragefenster.</p>
+
+<p>Die Dezemberwochen 2026 sind der Moment, in dem diese Trennung einfließt. Danach steuert der Kalender nur noch gegen die eigenen Voreinstellungen. Eine strukturierte <a href="/analyse">kostenlose Potenzialanalyse</a> zeigt für das einzelne Objekt, in welcher Woche welche Preisgrenze realistisch ist – die Datenlage ist inzwischen granular genug, um sie nicht mehr dem Bauchgefühl zu überlassen.</p>
+    `,
+    tableOfContents: [
+      { id: 'dreiwochen', text: 'Die drei Wochen sind nicht gleich', level: 2 },
+      { id: 'woche1', text: 'Woche 1: Das stärkste Fenster', level: 2 },
+      { id: 'woche2', text: 'Woche 2: Das strukturelle Loch', level: 2 },
+      { id: 'woche3', text: 'Woche 3: Das unterschätzte Fenster', level: 2 },
+      { id: 'kalkulation', text: 'Was eine saubere Woche-für-Woche-Kalkulation einbringt', level: 2 },
+      { id: 'buchungsfenster', text: 'Wann die Buchungen tatsächlich eintreffen', level: 2 },
+      { id: 'fazit', text: 'Die Februar-Regel', level: 2 },
+    ],
+    author: {
+      name: 'Julian Ograjensek',
+      role: 'Mitgründer & Geschäftsführer',
+      avatar: '/Julian.webp',
+    },
+    publishedAt: '2026-12-09',
+    category: 'Saisonalität & Markt',
+    tags: ['Semesterferien 2027', 'Februar', 'Wörthersee', 'Pricing', 'Nachfragefenster', 'Winter 2026/27', 'Kärnten', 'Nebensaison'],
+    featuredImage: 'https://images.unsplash.com/photo-1551698618-1dfe5d97d256?auto=format&fit=crop&w=1200&q=80',
+    featuredImageAlt: 'Verschneite Alpenlandschaft im Februar – Symbolbild für die drei gestaffelten Semesterferien-Wochen und ihre unterschiedlichen Nachfragefenster am Wörthersee',
+    readingTime: 6,
+  },
+  {
     slug: 'airbnb-top-gaeste-rabatt-15-prozent-woerthersee-dezember-2026',
     title: 'Airbnbs 15-Prozent-Rabatt für Top-Gäste am Wörthersee',
     description: 'Airbnb bietet seit Herbst 2026 einen 15-Prozent-Rabatt für Top-bewertete Gäste. Für Vermieter am Wörthersee ist das keine Rabattfrage, sondern eine Reichweitenfrage.',
