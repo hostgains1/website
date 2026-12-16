@@ -3,6 +3,92 @@ import { BlogPost } from '../types/blog';
 // Blog posts data - Add new articles here
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'wien-kurzzeitvermietungsregister-2027-signal-kaernten',
+    title: 'Wiens Register ab 2027: Was Kärnten-Vermieter daraus ableiten',
+    description: 'Wien führt am 1. Jänner 2027 eine Registrierungspflicht für Kurzzeitvermietung ein. Kärnten zieht nicht mit – aber die strukturellen Folgen reichen bis zum Wörthersee.',
+    excerpt: 'Das Wiener Kurzzeitvermietungsregistergesetz tritt mit 1. Jänner 2027 in Kraft. Für den Wörthersee bedeutet das operativ zunächst nichts – strategisch aber einiges. Drei Wirkungen, die auch ohne eigene Pflicht in Kärnten eintreten.',
+    content: `
+<p class="text-lg text-gray-600 mb-8 leading-relaxed">Mit 1. Jänner 2027 tritt in Wien das Kurzzeitvermietungsregistergesetz (WKVRG) in Kraft. Jede Wohneinheit, die über Airbnb, Booking.com oder vergleichbare Plattformen angeboten wird, braucht ab diesem Datum eine Registrierungsnummer, die im Inserat sichtbar ausgewiesen ist. Bestandsinserate haben eine Übergangsfrist bis Ende März 2027. Für Kärnten ändert sich in diesem Moment: formal nichts. Praktisch: einiges.</p>
+
+<p>Die Wiener Novelle ist das erste österreichische Landesgesetz, das die EU-Verordnung 2024/1028 für Kurzzeitvermietung mit einem funktionierenden Register unterlegt. Bis dahin war die Verordnung in Österreich eine Hülle – das Wirtschaftsministerium verwies darauf, dass kein Bundesland ein Verfahren eingerichtet hatte. Jetzt gibt es eine Vorlage.</p>
+
+<h2 id="wien-beschluss">Was in Wien tatsächlich beschlossen ist</h2>
+
+<p>Das WKVRG verlangt pro Wohneinheit eine eigene Registrierung. Die Nummer wird nach Prüfung durch die Stadt Wien vergeben und muss in jedem Plattforminserat erscheinen. Ohne gültige Nummer dürfen Angebote ab 1. April 2027 nicht mehr online stehen. Die angedrohten Strafen reichen bis <strong>50.000 Euro pro Verstoß</strong>.</p>
+
+<p>Die bisherige 90-Tage-Regel für Home-Sharing bleibt, wird aber auf <em>eine einzige Wohnung pro Vermieter in Wien</em> beschränkt. Gemeindewohnungen sind grundsätzlich ausgeschlossen. Die Nummer ist öffentlich abfragbar – Plattformen und Behörden können sie gegen das Register abgleichen.</p>
+
+<p>Die eigentliche Neuerung ist weniger die Nummer selbst als der Mechanismus dahinter: Die Plattform wird zur Schnittstelle, nicht der Vermieter. Wer ohne Nummer anbietet, verliert das Inserat – nicht nur die Buchung.</p>
+
+<h2 id="kaernten-direkt">Für Kärnten ändert sich operativ nichts</h2>
+
+<p>Kärnten hat weder ein Register nach EU-Verordnung eingerichtet noch ein eigenes Landesgesetz vergleichbarer Art in Vorbereitung. Das Reformpaket 2026 enthielt keinen Registrierungsparagrafen. Das Kärntner Zweitwohnungsabgabegesetz 2027, das am 1. Jänner in Kraft tritt, nimmt gewerbliche Kurzzeitvermietung ausdrücklich von der Abgabe aus. Die am 1. November 2026 eingeführte Aufenthaltsabgabe samt elektronischer Gästemeldung bleibt der aktuelle Bezugspunkt.</p>
+
+<p>Wer eine Ferienwohnung am Wörthersee inseriert, braucht am 1. Jänner 2027 keine Registrierungsnummer, um das Angebot online zu halten. Weder Airbnb noch Booking.com fragen in Kärnten eine solche Nummer ab. Das ist der operative Teil.</p>
+
+<p>Was dabei oft übersehen wird:<br>Nicht das Fehlen einer Pflicht ist die Nachricht – sondern die Tatsache, dass die Vorlage jetzt existiert.</p>
+
+<h2 id="indirekt">Drei Wege, auf denen die Wiener Pflicht trotzdem ankommt</h2>
+
+<h3 id="zweitimmobilie">Vermieter mit Zweitimmobilie in Wien</h3>
+
+<p>Ein beträchtlicher Teil der Wörthersee-Vermieter besitzt eine zweite Immobilie – häufig in Wien, oft selbst kurzzeitvermietet. Für diese Gruppe wird Wien ab 1. Jänner 2027 zur primären Baustelle. Jede Wiener Einheit muss registriert, die Nummer in jedes Inserat eingetragen und die 90-Tage-Grenze auf <em>eine</em> Wohnung konzentriert werden. Wer bisher mehrere Wiener Objekte parallel über Home-Sharing geführt hat, muss das Portfolio neu ordnen.</p>
+
+<p>Praktische Folge für Kärnten: Das Zeit- und Aufmerksamkeitsbudget solcher Vermieter wird in Q1 2027 Richtung Wien gezogen. Das betrifft dann auch das Wörthersee-Objekt, obwohl dort nichts zu tun ist. Wer in dieser Phase die Winter-zu-Frühjahr-Umstellung am See verpasst, verliert Preisspielraum – nicht wegen einer Pflicht, sondern wegen Fokus.</p>
+
+<h3 id="format">Das Inseratsformat wird dual</h3>
+
+<p>Airbnb und Booking.com werden ab Anfang 2027 Pflichtfelder für Registrierungsnummern in Wiener Inseraten einführen. Diese Änderungen laufen in beiden Plattformen nicht strikt getrennt nach Bundesland: Formularstrukturen, Backend-Checks und Hinweistexte werden österreichweit ausgerollt. Kärntner Inserate werden Felder sehen, die dort leer bleiben müssen – ein unscheinbares Detail, das in Dashboards, API-Integrationen und Multichannel-Setups spürbar wird.</p>
+
+<p>Für Vermieter mit Channel-Manager heißt das: Feldzuordnungen prüfen, Default-Belegungen testen. Das ist kein dramatischer Aufwand, aber ein nicht zu übersehender Punkt der Hygiene – gerade dort, wo Inserate über Zentralsysteme gespeist werden.</p>
+
+<h3 id="signalwirkung">Kärnten beobachtet, wie Wien es macht</h3>
+
+<p>Die zweite Hälfte 2027 wird in Wien zeigen, ob das Register in der Praxis funktioniert, wie viele Registrierungen tatsächlich eingehen und ob die Strafen durchsetzbar sind. Die Kärntner Landesregierung hat keinen Zeitdruck, ein eigenes System zu entwickeln – aber auch keinen Grund, die Wiener Erfahrung auszublenden. Sollte sich das Modell als operativ tragbar erweisen, ist die Hürde für einen Landtagsbeschluss in Kärnten strukturell niedriger als heute.</p>
+
+<p>Der realistische Zeithorizont für eine mögliche Kärntner Variante liegt damit nicht bei 2027, sondern eher bei <strong>2028 oder 2029</strong>. Vermieter, die jetzt neue Objekte in den Markt bringen oder bestehende Portfolios erweitern, planen sinnvollerweise mit der Annahme, dass eine Registrierungsnummer in Kärnten innerhalb von drei Jahren Standard sein wird – nicht Pflicht jetzt, aber absehbares Umfeld. Wer die eigene Ausgangslage sauber einordnen will, kann über eine strukturierte <a href="/analyse">Potenzialanalyse</a> den Status quo gegen den absehbaren Regulierungspfad abgleichen.</p>
+
+<h2 id="zweitwohnungsabgabe">Was das Kärntner Zweitwohnungsabgabegesetz 2027 dazulegt</h2>
+
+<p>Parallel zur Wiener Nachricht tritt in Kärnten am 1. Jänner 2027 das neue Zweitwohnungsabgabegesetz in Kraft. Es ersetzt das bisherige Regime und verschiebt die Abgabenlast auf reine Zweitwohnsitze ohne Vermietungsnutzung. Für gewerblich oder regelmäßig vermietete Ferienwohnungen bleibt die Befreiung bestehen, sofern die Nutzung dokumentiert ist.</p>
+
+<p>Das zentrale operative Detail: Die Befreiung ist <em>nachweispflichtig</em>. Gemeinden können Buchungsnachweise, Umsatzmeldungen und Plattformdaten anfordern. Wer zwischen Eigennutzung und Vermietung pendelt, braucht ab 2027 eine saubere Trennung in der Buchhaltung – sonst greift die Zweitwohnungsabgabe, obwohl eine Vermietung stattfindet.</p>
+
+<p>Das ist derzeit die einzige Kärntner Neuerung, die am 1. Jänner 2027 unmittelbar operativ wirkt. Sie verlangt dieselbe Art von Dokumentation, die ein Wiener Register verlangen würde – nur ohne das Register als zentrale Instanz. Wer heute ordentlich dokumentiert, erfüllt beides.</p>
+
+<h2 id="dokumentation">Wer sauber dokumentiert, hat bereits vorgearbeitet</h2>
+
+<p>Die Wiener Novelle und die Kärntner Zweitwohnungsabgabe verlangen beide dasselbe strukturelle Minimum: Pro Objekt eine klare Identität, pro Buchung eine saubere Spur, pro Jahr eine abrufbare Nutzungshistorie. Dieses Minimum wird in den nächsten Monaten zum neuen Normalzustand – unabhängig davon, in welchem Bundesland die Wohnung steht.</p>
+
+<p>Für Wörthersee-Objekte heißt das praktisch: Belegungskalender als geschlossene Datenquelle führen, Plattform-Statements lückenlos archivieren, Aufenthaltsabgabe und Gästemeldung konsistent mit den Buchungen halten. Was heute als ordentliche Buchhaltung läuft, ist 2027 die Grundlage für jeden amtlichen Nachweis – von der Gemeinde bis zur möglichen späteren Landesregistrierung.</p>
+
+<p>Wer das strukturiert über ein professionelles <a href="/airbnb-management">Airbnb Management in Kärnten</a> laufen lässt, hat diese Datenbasis ohnehin. Wer manuell arbeitet, sollte die Übergangsmonate bis März 2027 nutzen, um die Dokumentation in eine Form zu bringen, die Prüfungen standhält – nicht weil gerade eine ansteht, sondern weil die Wahrscheinlichkeit steigt.</p>
+
+<p>Die eigentliche Lehre aus Wien ist weniger die Nummer selbst. Es ist die Richtung: Behörden prüfen Kurzzeitvermietung ab 2027 nicht mehr über den Vermieter, sondern über die Plattform und das Objekt. Wer darauf vorbereitet ist, braucht keine Novelle abzuwarten.</p>
+    `,
+    tableOfContents: [
+      { id: 'wien-beschluss', text: 'Was in Wien tatsächlich beschlossen ist', level: 2 },
+      { id: 'kaernten-direkt', text: 'Für Kärnten ändert sich operativ nichts', level: 2 },
+      { id: 'indirekt', text: 'Drei Wege, auf denen die Wiener Pflicht trotzdem ankommt', level: 2 },
+      { id: 'zweitimmobilie', text: 'Vermieter mit Zweitimmobilie in Wien', level: 3 },
+      { id: 'format', text: 'Das Inseratsformat wird dual', level: 3 },
+      { id: 'signalwirkung', text: 'Kärnten beobachtet, wie Wien es macht', level: 3 },
+      { id: 'zweitwohnungsabgabe', text: 'Was das Kärntner Zweitwohnungsabgabegesetz 2027 dazulegt', level: 2 },
+      { id: 'dokumentation', text: 'Wer sauber dokumentiert, hat bereits vorgearbeitet', level: 2 },
+    ],
+    author: {
+      name: 'Mario Brenner',
+      role: 'Mitgründer & Geschäftsführer',
+      avatar: '/Mario.webp',
+    },
+    publishedAt: '2026-12-16',
+    category: 'Recht & Steuern',
+    tags: ['WKVRG', 'Wien 2027', 'Registrierungspflicht', 'Kärnten', 'Zweitwohnungsabgabe', 'Kurzzeitvermietung', 'Recht', 'EU-Verordnung'],
+    featuredImage: 'https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1200&q=80',
+    featuredImageAlt: 'Behördliche Dokumente mit Stempel und Unterschrift – Symbolbild für die Wiener Registrierungspflicht ab 2027 und ihre strukturellen Folgen für Kärntner Vermieter',
+    readingTime: 7,
+  },
+  {
     slug: 'semesterferien-2027-woerthersee-drei-nachfragefenster-februar',
     title: 'Semesterferien 2027 am Wörthersee: Drei Wochen, drei Märkte',
     description: 'Wien, Kärnten, Oberösterreich: Die gestaffelten Semesterferien 2027 schaffen drei unterschiedliche Nachfragefenster am Wörthersee – mit drei Pricing-Logiken statt einer Februar-Woche.',
