@@ -3,6 +3,96 @@ import { BlogPost } from '../types/blog';
 // Blog posts data - Add new articles here
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'weihnachts-silvester-fenster-woerthersee-dezember-2026',
+    title: 'Weihnachts-Silvester-Fenster am Wörthersee: Was die Restwoche trägt',
+    description: 'Zwischen 23. Dezember und 2. Januar liegen zwei Nachfragespitzen und ein stilles Band dazwischen. Was am Wörthersee in der Restwoche 2026/27 wirklich bewegt wird.',
+    excerpt: 'Die Weihnachts-Silvester-Woche wirkt wie ein durchgehender Hochpreiskorridor am Wörthersee. Tatsächlich zerfällt sie in drei unterschiedliche Mikrofenster – mit einem stillen Band dazwischen, das die Silvester-Preisarchitektur mehr prägt als die Spitze selbst.',
+    content: `
+<p class="text-lg text-gray-600 mb-8 leading-relaxed">Die Woche zwischen 23. Dezember und 2. Januar wirkt am Wörthersee wie ein durchgehender Hochpreiskorridor. Zwei Feiertagsspitzen, dazwischen Schnee, Berge, See – alles vermeintlich gebucht. Beim zweiten Hinsehen fällt der Korridor in drei Mikrofenster auseinander, und das stille Band in der Mitte verhält sich anders, als die meisten Kalender zeigen.</p>
+
+<p>Die Hauptsaison 2026/27 bewegt sich in einem Umfeld, das in den vergangenen beiden Wintern nicht eindeutig war. Die Alpen melden nach einem schneereichen November eine dicke Schneedecke, was den Buchungsdruck Richtung schneesichere Regionen verschiebt. Gleichzeitig zeigen Verfügbarkeitsdaten, dass selbst in der Spitzenwoche nicht alles voll ist: Die Hütten-Verfügbarkeitsseite hutradar.app listet für den Silvestertag 2026 noch 126 von 241 online buchbaren Alpenvereinshütten mit freien Plätzen – rund <strong>52 Prozent</strong>, zehn Tage vor dem Jahreswechsel.</p>
+
+<h2 id="zwei-spitzen-ein-tal">Zwei Spitzen, ein Tal – der Dezember am Wörthersee strukturell</h2>
+
+<p>Der Wörthersee ist kein Skihauptziel. Er ist ein Winter-Zweitziel: Thermen, See-Spaziergänge, Weihnachtsmärkte in Klagenfurt und Velden, dazu die nahen Skigebiete Gerlitzen, Nassfeld und Bad Kleinkirchheim. Dieses Profil erzeugt zwei klare Nachfragespitzen im Dezember.</p>
+
+<p>Die erste Spitze ist das <strong>Weihnachtsband vom 23. bis 26. Dezember</strong>. Dominant familiär, überwiegend österreichischer und süddeutscher Quellmarkt, drei bis vier Nächte Aufenthalt, Buchung meist im November oder sehr früh im Dezember abgeschlossen.</p>
+
+<p>Die zweite Spitze ist das <strong>Silvester-Fenster vom 30. Dezember bis 2. Januar</strong>. Jünger, international gemischter, kürzer (zwei bis drei Nächte), höherer ADR, Buchungsverhalten uneinheitlich – von August-Frühbuchern bis zu Zwölf-Tage-Vorläufen alles vertreten.</p>
+
+<p>Dazwischen liegt ein Tal: <strong>27. bis 29. Dezember</strong>. Drei Tage, die im Durchschnittspreis der Woche verschwinden – und trotzdem die Preisarchitektur tragen.</p>
+
+<h2 id="stille-band">Das stille Band zwischen 27. und 29. Dezember</h2>
+
+<p>In diesen drei Tagen überlagern sich zwei Bewegungen. Ein Teil der Weihnachtsgäste ist bereits abgereist. Die Silvestergäste reisen erst ab dem 30. Dezember an. Dazwischen steht entweder eine Lücke oder ein verlängerter Aufenthalt, den wenige Vermieter aktiv anpreisen.</p>
+
+<p>Der Reflex liegt nahe: Preise senken, das Loch füllen. Praktisch funktioniert das in 2026/27 kaum. Die Nachfrage in diesem Band kommt nicht aus klassischer Last-Minute-Suche, sondern aus zwei Nischen: aus Buchungen für den vollen Zeitraum <em>24. Dezember bis 2. Januar</em> – also Familien, die den gesamten Korridor am See verbringen – und aus einem kleineren Strom an Zwischen-Weihnachten-und-Silvester-Reisenden, die Schnee, Ruhe und niedrige Erwartung an öffentliches Programm suchen.</p>
+
+<p>Beide Gruppen reagieren nicht auf Preissenkungen, sondern auf <strong>Mindestaufenthalt und Paketlogik</strong>. Eine Wohnung, die am 27. mit drei Nächten Mindestaufenthalt zu normalen Winterpreisen angeboten wird, füllt sich oft noch – eine, die isoliert einzelne Nächte zum Rabattpreis anbietet, meistens nicht.</p>
+
+<p>Was dabei leicht übersehen wird:<br>Das stille Band ist weniger ein Last-Minute-Fenster als ein Strukturfenster. Wer es als Lücke behandelt, verliert Marge. Wer es als Brücke zwischen den Spitzen behandelt, hebt den Durchschnittspreis der ganzen Woche.</p>
+
+<h2 id="marktdaten">Was die Marktdaten 2026/27 andeuten</h2>
+
+<p>Belastbare öffentliche Zahlen zur Wörthersee-Buchungslage Ende Dezember 2026 sind knapp. Was sich aus angrenzenden Quellen ableiten lässt:</p>
+
+<p>Branchenberichte rechnen für die Weihnachtsferien in den alpinen Hotelmärkten mit rund <strong>70 Prozent Auslastung</strong> gegenüber 82 Prozent im Vorjahr – ein Rückgang um zwölf Prozentpunkte. Für Kurzzeitvermietung ist diese Zahl kein direkter Benchmark, aber ein Indikator: Wo Hotels nicht voll laufen, bleibt mehr Last-Minute-Nachfrage im Markt – und ein Teil davon wandert in günstigere oder flexiblere Ferienwohnungen.</p>
+
+<p>Die Alpenvereinshütten-Verfügbarkeit (rund 52 Prozent mit freien Plätzen an Silvester, Stichtag 19. Dezember) deutet in dieselbe Richtung. Der Bergurlaub ist solide gebucht, aber nicht ausverkauft. In diesem Umfeld verschiebt sich die Entscheidungslogik später Gäste: Sie wählen nicht mehr Berghotel versus Ferienwohnung, sondern Region gegen Region. Wörthersee tritt gegen Salzburger Land, Osttirol und Südtirol an – nicht gegen das Nachbarchalet.</p>
+
+<p>Operative Konsequenz für den Seebereich: Flexibilität, Buchbarkeit und Inseratsklarheit sind in diesen zehn Tagen wichtiger als der absolute Preispunkt.</p>
+
+<h2 id="reflex-preis-runter">Warum der Reflex "Preis runter" in dieser Phase selten trägt</h2>
+
+<p>Das verbreitete Muster lautet: Am 23. Dezember die Belegung prüfen, bei Leerstand im stillen Band den Preis reduzieren, bis es gebucht wird. In 2024 und 2025 war das vielerorts noch der Hebel, der funktionierte. In 2026/27 funktioniert er aus drei Gründen schwächer.</p>
+
+<p>Erstens ist die Zahl der Suchenden kleiner als die Zahl der verfügbaren Objekte. Eine Preissenkung von 20 Prozent erzeugt in einem dünnen Markt nicht genug zusätzliche Nachfrage, um den Verlust aufzufangen. Die Elastizität liegt unter eins.</p>
+
+<p>Zweitens zieht Airbnbs Smart-Pricing-Empfehlung für diese Tage strukturell nach unten – der Algorithmus liest die Lücke, nicht den Grund dafür. Wer der Empfehlung folgt, landet rasch bei Preisen, die den Jahreswechsel insgesamt verwässern, nicht nur das stille Band.</p>
+
+<p>Drittens ist die Weihnachts-Silvester-Woche in Gästewahrnehmung ein zusammenhängender Block. Wer am 27. Dezember 90 Euro für eine Nacht sieht und am 31. Dezember 220 Euro, liest den Vergleich – und zögert. Preissprünge innerhalb derselben Woche erzeugen keine Buchung, sondern Vergleichsklicks.</p>
+
+<h2 id="hebel">Drei Hebel, die in der Restwoche noch tragen</h2>
+
+<p>Was in den verbleibenden Tagen 2026 realistisch wirkt, ist strukturell – nicht preislich.</p>
+
+<p><strong>Mindestaufenthalt erweitern.</strong> Ein Mindestaufenthalt von drei Nächten mit Checkin ab 27. Dezember rahmt das stille Band als eigenes Angebot. Zwei-Nacht-Buchungen werden abgelehnt, aber dreitägige Aufenthalte stabilisieren den Durchschnittspreis der Woche.</p>
+
+<p><strong>Inseratstitel saisonal schärfen.</strong> Der Standardtitel "Ferienwohnung am Wörthersee" fällt im Algorithmus bei Suchbegriffen durch, die in dieser Woche konkret abgefragt werden: <em>Winter</em>, <em>Weihnachtsmarkt</em>, <em>Therme</em>, <em>Silvester</em>, <em>Gerlitzen</em>, <em>Nassfeld</em>. Ein Titel, der zwei dieser Begriffe aufnimmt, steigt in der Trefferliste – gerade bei schwacher Last-Minute-Nachfrage.</p>
+
+<p><strong>Antwortzeit unter eine Stunde drücken.</strong> In der Woche vor Silvester entscheidet die Antwortgeschwindigkeit stärker über die Buchung als der Preis. Anfragen laufen in dieser Phase aus Minutenentscheidungen heraus – abends, nach dem Essen, kurz vor dem Schlafengehen. Wer nach 20 Uhr erst am nächsten Vormittag antwortet, verliert das Fenster. Wer eine strukturierte <a href="/leistungen">Full-Service-Kurzzeitvermietung</a> betreibt, hat diesen Punkt ohnehin abgedeckt.</p>
+
+<h2 id="januar">Was ab dem 2. Januar neu sortiert wird</h2>
+
+<p>Am 2. Januar verschiebt sich die Buchungslogik komplett. Der Jänner ist am Wörthersee strukturell schwach – ohne Skifokus kein Anker für siebentägige Buchungen, ohne Semesterferien kein Familienstrom, ohne Programm außer Thermen und Winterwanderung ein eng begrenztes Zielpublikum. Preise fallen in der Regel um 30 bis 40 Prozent gegenüber der Silvesterwoche.</p>
+
+<p>Entscheidend für den Jahresanfang ist weniger der Preis als die <strong>Kalenderpflege</strong>: Sperrdaten setzen, Übergangstage für die Semesterferien ab 7. Februar 2027 freihalten, Mindestaufenthalte für den 23. bis 30. Januar auf zwei bis drei Nächte heben (wenig Nachfrage, nicht einzelne Nächte offenlassen), sowie Buchungsanfragen aus November und Dezember, die für den Jänner angefragt und nicht beantwortet wurden, nachträglich reaktivieren.</p>
+
+<p>Das stille Band zwischen den Feiertagen ist dabei nicht nur eine Dezemberfrage. Es ist die Scharnierstelle, an der sich entscheidet, ob eine Wörthersee-Wohnung mit sauberem Durchschnittspreis ins neue Jahr geht – oder mit einem Loch, das die ersten vier Jänner-Wochen nicht aufholen können. Wer die Datenbasis für solche Entscheidungen im Alltag aufbauen möchte, findet im strukturierten <a href="/airbnb-management">Airbnb Management in Kärnten</a> die Grundlage dafür.</p>
+
+<p>Wer in den nächsten sieben Tagen etwas verändern will, verändert nicht den Silvesterpreis. Der ist seit Wochen gesetzt. Veränderbar ist die Brücke dazwischen – und sie entscheidet, wie viel von dem, was im Kalender als Hochsaison steht, am Jahresende auch als Hochsaison abgerechnet wird.</p>
+    `,
+    tableOfContents: [
+      { id: 'zwei-spitzen-ein-tal', text: 'Zwei Spitzen, ein Tal – der Dezember am Wörthersee strukturell', level: 2 },
+      { id: 'stille-band', text: 'Das stille Band zwischen 27. und 29. Dezember', level: 2 },
+      { id: 'marktdaten', text: 'Was die Marktdaten 2026/27 andeuten', level: 2 },
+      { id: 'reflex-preis-runter', text: 'Warum der Reflex "Preis runter" in dieser Phase selten trägt', level: 2 },
+      { id: 'hebel', text: 'Drei Hebel, die in der Restwoche noch tragen', level: 2 },
+      { id: 'januar', text: 'Was ab dem 2. Januar neu sortiert wird', level: 2 },
+    ],
+    author: {
+      name: 'Julian Ograjensek',
+      role: 'Mitgründer & Geschäftsführer',
+      avatar: '/Julian.webp',
+    },
+    publishedAt: '2026-12-23',
+    category: 'Saisonalität & Markt',
+    tags: ['Silvester 2026/27', 'Weihnachten', 'Wörthersee', 'Last Minute', 'Buchungsvorlauf', 'Pricing', 'Nachfragefenster', 'Kurzzeitvermietung'],
+    featuredImage: 'https://images.unsplash.com/photo-1482517967863-00e15c9b44be?auto=format&fit=crop&w=1200&q=80',
+    featuredImageAlt: 'Verschneite Winterszene am Abend mit warmem Licht – Symbolbild für das Weihnachts-Silvester-Fenster am Wörthersee und die stille Woche zwischen den Feiertagen',
+    readingTime: 7,
+  },
+  {
     slug: 'wien-kurzzeitvermietungsregister-2027-signal-kaernten',
     title: 'Wiens Register ab 2027: Was Kärnten-Vermieter daraus ableiten',
     description: 'Wien führt am 1. Jänner 2027 eine Registrierungspflicht für Kurzzeitvermietung ein. Kärnten zieht nicht mit – aber die strukturellen Folgen reichen bis zum Wörthersee.',
