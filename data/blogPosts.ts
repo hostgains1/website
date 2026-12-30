@@ -3,6 +3,88 @@ import { BlogPost } from '../types/blog';
 // Blog posts data - Add new articles here
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'jaenner-woerthersee-nebensaison-2027-strukturverschiebung',
+    title: 'Jänner am Wörthersee: Warum die Nebensaison 2026/27 anders läuft',
+    description: 'Der Jänner galt am Wörthersee lange als flaches Tal zwischen zwei Saisons. Die Daten aus 2026 und die Buchungsmuster für 2027 zeigen eine strukturelle Verschiebung.',
+    excerpt: 'Jänner und Februar wurden am Wörthersee jahrelang als Loch zwischen Silvester und Semesterferien behandelt. Die Übernachtungsdaten 2026 zeigen etwas anderes – und die Buchungsmuster für 2027 bestätigen es.',
+    content: `
+<p class="text-lg text-gray-600 mb-8 leading-relaxed">Der Wörthersee-Jänner galt lange als Pflichtphase: zu überstehen, zu füllen oder abzuschreiben. Die amtlichen Zahlen aus 2026 zeigen ein anderes Bild – und die Buchungsmuster für 2027 bestätigen es. Der Jänner verliert seinen Charakter als Loch zwischen Weihnachten und Semesterferien und wird zu einer eigenständigen, wenn auch leisen, Nachfragephase.</p>
+
+<p>Die Landesstatistik Kärnten hat die Werte für den Jänner 2026 abschließend ausgewiesen. Das Bundesland zählte <strong>880.955 Übernachtungen und 213.483 Ankünfte</strong> – das zweitbeste Jänner-Ergebnis seiner Geschichte. Die Tourismusregion Wörthersee/Rosental kam auf 17.735 Übernachtungen und lag damit <strong>4,9 Prozent über dem Vorjahr</strong>.</p>
+
+<p>Interessanter als das Plus selbst ist, wo es herkam.</p>
+
+<h2 id="zahlen">Die Zahlen hinter dem Jänner-Reflex</h2>
+
+<p>Klagenfurt meldete im Jänner 2026 insgesamt 18.655 Übernachtungen in gewerblichen Beherbergungsbetrieben, nach einem spürbar schwächeren Jänner 2025. Herausgerechnet nach Unterkunftsart fällt eine Kategorie auf: Ferienwohnungen kamen auf 1.041 Ankünfte und <strong>2.827 Übernachtungen</strong>. Im Jänner 2025 waren es 980 Ankünfte und 2.479 Übernachtungen. Das sind rund <strong>14 Prozent mehr Nächte</strong> in genau dem Monat, der gilt, als wäre nichts los.</p>
+
+<p>Das Signal ist nicht die Höhe des Wachstums. Das Signal ist, dass das Wachstum in Ferienwohnungen deutlich über dem Gesamtmarkt liegt. Jänner-Nachfrage verlagert sich in längere, wohnungsartige Aufenthalte – weg vom klassischen Hotelformat.</p>
+
+<h2 id="herkunft-ruf">Woher der stille Monat seinen Ruf hat</h2>
+
+<p>Der Jänner-Reflex entstand in einer anderen Zeit. Als der Wörthersee noch primär ein Sommerziel war und Winterurlaub fast ausschließlich ein Skihotelthema, bedeutete Jänner: abgeschlossene Weihnachtssaison, keine eigene Wintersaison, drei Wochen bis zu den ersten Semesterferien. Preise fielen um 30 bis 40 Prozent, Mindestaufenthalte wurden aufgeweicht, Kalender teilweise ganz gesperrt.</p>
+
+<p>Dieses Muster war strukturell logisch, solange die Nachfrage ausschließlich aus klassischen Urlaubsgästen bestand. Es ist weniger logisch, seit der Jänner drei zusätzliche Nachfragequellen bekommen hat – alle in den letzten vier Jahren entstanden.</p>
+
+<h2 id="verschiebung">Was sich strukturell verschoben hat</h2>
+
+<p>Erstens: <strong>Mid-Term-Mieten</strong>. Aufenthalte zwischen 14 und 28 Nächten wachsen seit 2023 kontinuierlich, auch in Kärnten. Zielgruppe sind nicht Touristen, sondern mobile Berufstätige, Monteure, Projektmitarbeiter mit temporären Einsätzen in Klagenfurt oder Villach, dazu Winter-"Slowmads" aus Deutschland und Osteuropa. Der Jänner ist für diese Gruppe kein Nebensaisonmonat, sondern ein ruhiger, günstiger, gut ausgestatteter Standort.</p>
+
+<p>Zweitens: <strong>verlängerte Weihnachtsferien</strong>. Die Grenze zwischen dem klassischen Weihnachtsurlaub (bis 2. Januar) und dem regulären Jänner weicht auf. Deutsche Schulferien enden erst am 6. Januar, in Teilen der Schweiz später, in Tschechien und der Slowakei Mitte Januar. Wer Homeoffice hat, verlängert bis in die zweite Jänner-Woche. Diese Aufenthalte landen rechnerisch im Jänner, obwohl sie Teil des Silvesterkorridors sind.</p>
+
+<p>Drittens: <strong>Wellness- und Thermenwochenenden</strong>. Die Angebote in Warmbad-Villach, Kathreinkogel und Bad Kleinkirchheim erzeugen in den Jänner-Wochenenden ein eigenes, dichtes Muster an Zwei- und Drei-Nacht-Aufenthalten – oft als Kurzfristbuchung zwei bis fünf Tage vor Anreise.</p>
+
+<h2 id="zusammensetzung">Wie sich Jänner-Nachfrage heute zusammensetzt</h2>
+
+<p>Aus diesen drei Strömen entsteht ein Nachfrageprofil, das sich von jedem anderen Wörthersee-Monat unterscheidet. Zwei klare Spitzen – das verlängerte Weihnachtsband bis etwa 10. Januar und die österreichischen Semesterferien ab 7. Februar 2027 – dazwischen ein stabiles Grundrauschen aus Mid-Term und Wellness-Wochenenden.</p>
+
+<p>Entscheidend ist: Dieses Grundrauschen braucht ein anderes Inserat als die Hauptsaison. Der klassische Sommer-Airbnb-Text betont See, Terrasse, kurze Wege zum Wasser. Für den Jänner-Mid-Term-Gast ist das nachrangig. Gefragt sind <strong>stabiles WLAN, Arbeitsplatz, Waschmaschine, Nähe zu Supermarkt und öffentlichem Verkehr</strong>. Gefragt sind ebenfalls Aufenthaltsdauern zwischen zwei und vier Wochen mit klar ausgewiesenem Monatsrabatt – nicht als Lockangebot, sondern als saubere Preismechanik.</p>
+
+<p><em>Der Hebel ist Positionierung, nicht Preis.</em></p>
+
+<p>Eine Jänner-Wohnung, die mit Sommerinserat und Sommerkalender gegen Mid-Term-Suchende antritt, verliert diese Anfragen vollständig – nicht weil der Preis falsch wäre, sondern weil sie in den entsprechenden Suchfiltern nicht auftaucht. Dieselbe Wohnung mit sauber gesetzter Rabattstruktur erscheint in den Ergebnissen für 14-, 21- und 28-Nächte-Suchen, bei denen die Konkurrenz am Wörthersee dünn ist.</p>
+
+<h2 id="hebel-2027">Drei Hebel, die 2027 an Gewicht gewinnen</h2>
+
+<p><strong>Mindestaufenthalt differenzieren.</strong> Vier Nächte zwischen Montag und Donnerstag, zwei Nächte am Wochenende, 14 Nächte als eigene Mid-Term-Stufe mit hinterlegtem Monatsrabatt. Diese Staffelung wird vom Algorithmus belohnt und reduziert gleichzeitig die operative Last – weniger Ein- und Auszüge, weniger Reinigungszyklen, stabilere Gastkommunikation.</p>
+
+<p><strong>Inseratstitel zweigleisig schärfen.</strong> Ein Titel, der im Januar die Begriffe <em>Arbeitsplatz</em>, <em>Monatsrabatt</em>, <em>WLAN</em> und <em>Zentrum</em> einbaut, rutscht in einen anderen Suchkorridor als ein Sommer-Titel. Für die Semesterferien-Spitze ab Februar wird im Jänner ohnehin auf Winter-Keywords getauscht – zwei Mikrophasen, ein Objekt.</p>
+
+<p><strong>Kalender bis 1. März 2027 abschließen.</strong> Die Semesterferien-Vorlaufbuchungen laufen bereits seit Oktober. Wer am 10. Januar 2027 noch keine klaren Preise für den 6. bis 20. Februar gesetzt hat, verliert dort einen zweistelligen Prozentsatz an möglichen Buchungen. In Mid-Term-Kombination wirkt das umso stärker, weil die Wohnung für Vier-Wochen-Aufenthalte, die in den Februar reichen, nicht mehr sichtbar ist.</p>
+
+<p>Wer diese Muster strukturiert in den Alltag übersetzen will, findet im <a href="/airbnb-management-kaernten">Kurzzeitvermietung-Management in Kärnten</a> die operative Grundlage – inklusive differenzierter Pricing-Staffeln und Mehrkanal-Pflege für den Nebensaisonkorridor.</p>
+
+<h2 id="februar-2027">Was der Februar 2026 für den Februar 2027 andeutet</h2>
+
+<p>Der Februar 2026 war für die Region Wörthersee/Rosental auffällig stark: <strong>plus 28,9 Prozent Übernachtungen</strong> gegenüber dem Vorjahresmonat. Ein Einzelwert ist kein Trend, aber dieser Sprung folgt einem Muster, das sich seit 2023 wiederholt – Februar wächst schneller als Jänner, Jänner schneller als Dezember.</p>
+
+<p>Übersetzt für 2027: Die Semesterferien werden früh buchen (das ist seit Oktober sichtbar), aber der eigentliche Zugewinn wird nicht in der Spitzenwoche liegen. Er findet in den flankierenden Tagen statt – 1. bis 6. Februar, 21. bis 28. Februar – und in der zweiten Februar-Hälfte, die in vielen Kalendern noch unbepreist steht.</p>
+
+<p>Wer die konkrete Lücke für das eigene Objekt sauber durchrechnen möchte, kann über die <a href="/analyse">kostenlose Potenzialanalyse</a> einsteigen – sie zeigt, wo zwischen Mitte Januar und Ende Februar realistisch Umsatz liegt, ohne das Inserat zu überladen.</p>
+
+<p>Der Jänner ist nicht mehr der tote Monat, als der er behandelt wird. Er ist leiser als der Sommer, aber nicht leer. Wer ihn so behandelt, verliert nicht nur die Jänner-Nächte – sondern auch die Datenbasis, auf der sich die folgenden sechs Monate planen lassen.</p>
+    `,
+    tableOfContents: [
+      { id: 'zahlen', text: 'Die Zahlen hinter dem Jänner-Reflex', level: 2 },
+      { id: 'herkunft-ruf', text: 'Woher der stille Monat seinen Ruf hat', level: 2 },
+      { id: 'verschiebung', text: 'Was sich strukturell verschoben hat', level: 2 },
+      { id: 'zusammensetzung', text: 'Wie sich Jänner-Nachfrage heute zusammensetzt', level: 2 },
+      { id: 'hebel-2027', text: 'Drei Hebel, die 2027 an Gewicht gewinnen', level: 2 },
+      { id: 'februar-2027', text: 'Was der Februar 2026 für den Februar 2027 andeutet', level: 2 },
+    ],
+    author: {
+      name: 'Mario Brenner',
+      role: 'Mitgründer & Geschäftsführer',
+      avatar: '/Mario.webp',
+    },
+    publishedAt: '2026-12-30',
+    category: 'Saisonalität & Markt',
+    tags: ['Jänner 2027', 'Nebensaison', 'Wörthersee', 'Mid-Term', 'Semesterferien 2027', 'Mindestaufenthalt', 'Pricing', 'Kurzzeitvermietung'],
+    featuredImage: 'https://images.unsplash.com/photo-1544077960-604201fe74bc?auto=format&fit=crop&w=1200&q=80',
+    featuredImageAlt: 'Ruhige verschneite Winterlandschaft am Alpensee in gedämpftem Licht – Symbolbild für den stillen, aber strukturell veränderten Jänner am Wörthersee',
+    readingTime: 6,
+  },
+  {
     slug: 'weihnachts-silvester-fenster-woerthersee-dezember-2026',
     title: 'Weihnachts-Silvester-Fenster am Wörthersee: Was die Restwoche trägt',
     description: 'Zwischen 23. Dezember und 2. Januar liegen zwei Nachfragespitzen und ein stilles Band dazwischen. Was am Wörthersee in der Restwoche 2026/27 wirklich bewegt wird.',
